@@ -16,7 +16,7 @@
 
     <input type="text" id="user-name" placeholder="Enter your name">
 
-    <button onclick="enterWebsite()">Enter NEXORA</button>
+    <button id="enter-button">Enter NEXORA</button>
 </div>
 
     <div class="dashboard">
@@ -203,6 +203,23 @@
 
 
 <script src="script.js"></script>
+
+<script>
+document.getElementById("enter-button").addEventListener("click", function() {
+    const name = document.getElementById("user-name").value.trim();
+
+    if (name === "") {
+        alert("Please enter your name!");
+        return;
+    }
+
+    document.getElementById("welcome-screen").style.display = "none";
+    document.getElementById("dashboard-greeting").textContent =
+        "Welcome, " + name + "! ✨";
+    document.getElementById("profile-letter").textContent =
+        name.charAt(0).toUpperCase();
+});
+</script>
 
 <script>
 function enterWebsite() {
