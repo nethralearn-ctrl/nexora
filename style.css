@@ -276,3 +276,44 @@ footer {
         width: calc(100% - 65px);
     }
 }
+
+/* NAME ENTRY SCREEN */
+#welcome-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: #0b1025;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    color: white;
+}
+
+#welcome-screen h1 {
+    color: #a78bfa;
+    font-size: 40px;
+}
+
+#welcome-screen p {
+    color: #cbd5e1;
+}
+
+#welcome-screen input {
+    padding: 14px;
+    width: 280px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background: #171b32;
+    color: white;
+}
+
+#welcome-screen button {
+    padding: 13px 28px;
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
