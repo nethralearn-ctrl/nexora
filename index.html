@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | Smart Study Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2 class="logo">NEXORA<span>.</span></h2>
+        <p class="tagline">YOUR SMART STUDY SPACE</p>
+
+        <nav>
+            <a href="#welcome" class="active">⌂ Dashboard</a>
+            <a href="#planner">▣ My Planner</a>
+            <a href="#smart-plan">✧ Smart Study Plan</a>
+            <a href="#stress">♡ Stress Monitor</a>
+            <a href="#timer">◷ Study Timer</a>
+            <a href="#revision">⟳ Smart Revision</a>
+            <a href="#success">★ My Success</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Small steps.</p>
+            <p>Big achievements.</p>
+        </div>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- WELCOME -->
+        <section id="welcome" class="welcome">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL STUDY ASSISTANT</p>
+                <h1>Welcome to NEXORA ✨</h1>
+                <p>Plan smarter. Learn better. Achieve more.</p>
+            </div>
+            <div class="profile">N</div>
+        </section>
+
+
+        <!-- OVERVIEW CARDS -->
+        <section class="overview">
+            <div class="card">
+                <p>Tasks Completed</p>
+                <h2 id="completed-count">0</h2>
+                <span>Keep moving forward</span>
+            </div>
+
+            <div class="card">
+                <p>Pending Tasks</p>
+                <h2 id="pending-count">0</h2>
+                <span>One task at a time</span>
+            </div>
+
+            <div class="card">
+                <p>Study Progress</p>
+                <h2 id="progress">0%</h2>
+                <span>Your progress matters</span>
+            </div>
+        </section>
+
+
+        <!-- MY PLANNER -->
+        <section id="planner" class="section">
+            <h2>My Planner</h2>
+            <p class="description">Organise your daily learning goals.</p>
+
+            <div class="card">
+                <input type="text" id="task-input"
+                    placeholder="Enter your study task">
+
+                <button id="add-task">+ Add Task</button>
+
+                <ul id="task-list"></ul>
+            </div>
+        </section>
+
+
+        <!-- SMART STUDY PLAN -->
+        <section id="smart-plan" class="section">
+            <h2>Smart Study Plan ✧</h2>
+            <p class="description">
+                Your personalised study recommendations.
+            </p>
+
+            <div class="card">
+                <h3>AI Study Assistant</h3>
+                <p id="recommendation">
+                    Add your study tasks to receive smart recommendations.
+                </p>
+                <button id="generate-plan">Generate My Plan</button>
+            </div>
+        </section>
+
+
+        <!-- STRESS MONITOR -->
+        <section id="stress" class="section">
+            <h2>Stress Monitor ♡</h2>
+            <p class="description">
+                Take a moment to check how you feel.
+            </p>
+
+            <div class="card">
+                <label for="mood">How are you feeling today?</label>
+
+                <select id="mood">
+                    <option value="">Choose your mood</option>
+                    <option value="calm">Calm</option>
+                    <option value="okay">Okay</option>
+                    <option value="stressed">Stressed</option>
+                    <option value="tired">Tired</option>
+                </select>
+
+                <p id="mood-message"></p>
+            </div>
+        </section>
+
+
+        <!-- STUDY TIMER -->
+<section id="timer" class="section">
+    <h2>Study Timer ◷</h2>
+    <p class="description">Set your own focus time.</p>
+
+    <div class="card timer-card">
+
+        <h1 id="timer-display">00:25:00</h1>
+
+        <div class="timer-inputs">
+            <input type="number" id="timer-hours"
+                   min="0" max="99" value="0" placeholder="HH">
+
+            <input type="number" id="timer-minutes"
+                   min="0" max="59" value="25" placeholder="MM">
+
+            <input type="number" id="timer-seconds"
+                   min="0" max="59" value="0" placeholder="SS">
+        </div>
+
+        <button id="start-timer">Start</button>
+        <button id="pause-timer">Pause</button>
+        <button id="reset-timer">Reset</button>
+
+    </div>
+</section>
+
+        <!-- SMART REVISION -->
+        <section id="revision" class="section">
+            <h2>Smart Revision ⟳</h2>
+            <p class="description">
+                Stay consistent with your revision.
+            </p>
+
+        <div class="card">
+            <h3>Your Revision Space</h3>
+            <p id="revision-suggestion">
+            Your revision suggestions will appear here.
+            </p>
+            <button id="generate-revision">Generate Revision</button>
+        </div>
+        </section>
+
+
+        <!-- MY SUCCESS -->
+        <section id="success" class="section">
+            <h2>My Success ★</h2>
+            <p class="description">
+                Every completed task is a step towards your goal.
+            </p>
+
+            <div class="card">
+                <h3>Your Achievements</h3>
+                <p id="achievement-message">
+                    Your achievements will appear here.
+                </p>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 NEXORA | Learn • Grow • Achieve</p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
