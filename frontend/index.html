@@ -201,6 +201,28 @@
     </main>
 </div>
 
+
 <script src="script.js"></script>
+
+<script>
+function enterWebsite() {
+    const name = document.getElementById("user-name").value.trim();
+
+    if (name === "") {
+        alert("Please enter your name!");
+        return;
+    }
+
+    document.getElementById("welcome-screen").style.display = "none";
+
+    document.getElementById("dashboard-greeting").textContent =
+        "Welcome, " + name + "! ✨";
+
+    document.getElementById("profile-letter").textContent =
+        name.charAt(0).toUpperCase();
+}
+</script>
+
 </body>
 </html>
+
